@@ -1,0 +1,5 @@
+{
+  "name": "Wedding Wrapped",
+  "description": "A Spotify-styled wedding invitation where wedding events are presented as tracks in a playlist, complete with audio crossfading and immersive visuals.",
+  "requestFramePermissions": []
+}
